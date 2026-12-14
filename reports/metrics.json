@@ -1,0 +1,26 @@
+{
+  "model": "Logistic Regression",
+  "best_params": {
+    "model__alpha": 10
+  },
+  "cv_log_loss": 0.4616,
+  "cv_roc_auc": 0.8555,
+  "test_metrics": {
+    "accuracy": 0.8108,
+    "precision": 0.8913,
+    "recall": 0.82,
+    "f1": 0.8542,
+    "roc_auc": 0.9283
+  },
+  "n_train": 292,
+  "n_test": 74,
+  "features": [
+    "pressure",
+    "dewpoint",
+    "humidity",
+    "cloud",
+    "sunshine",
+    "winddirection",
+    "windspeed"
+  ]
+}
